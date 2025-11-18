@@ -1,0 +1,168 @@
+{
+  "tasks": [
+    {
+      "title": "Shop website",
+      "description": "choose an e-commerce platform, register a domain name, and select a web host. Then, design your store, add products, set up payment and shipping options, and launch it",
+      "priority": "Low",
+      "dueDate": "2025-11-30",
+      "project": "angular",
+      "subtasks": [
+        {
+          "name": "Plan and set up the foundation",
+          "completed": true
+        },
+        {
+          "name": "Design and build your store",
+          "completed": true
+        },
+        {
+          "name": "Launch and grow",
+          "completed": true
+        }
+      ],
+      "payment": {
+        "amount": "10000",
+        "currency": "INR",
+        "method": "UPI",
+        "status": "Pending"
+      },
+      "id": 1
+    },
+    {
+      "title": "frontend for a coffee shop website ",
+      "description": "Hero: A welcoming section with an introduction to your coffee shop and includes a navigation menu.\nAbout: Information about your coffee shop’s history and mission.\nMenu: Details about the products and services you offer.\nTestimonials: Why customers love your coffee shop (slider).\nGallery: A showcase of your coffee shop’s ambiance and offerings.\nContact: A form or contact information for visitors to get in touch.\nFooter: Additional links and information, such as social media profiles.",
+      "priority": "Medium",
+      "dueDate": "2025-12-06",
+      "project": "Tailwind css",
+      "subtasks": [
+        {
+          "name": "Planning and Design:",
+          "completed": false
+        },
+        {
+          "name": "Testing and Optimization:",
+          "completed": false
+        },
+        {
+          "name": "Deployment:",
+          "completed": false
+        }
+      ],
+      "payment": {
+        "amount": "150",
+        "currency": "USD",
+        "method": "Credit Card",
+        "status": "Pending"
+      },
+      "id": 2
+    },
+    {
+      "title": "Ticket Booking system",
+      "description": "To create a ticket booking site, you must first choose a domain name, hosting, and a website platform. Then, you can design the site, define your ticketing options (like event types or seat classes), and set up the booking and payment systems. Finally, you'll customize the booking forms, set policies, and launch the site",
+      "priority": "High",
+      "dueDate": "2025-12-05",
+      "project": "Mern stack both frond end anf backend",
+      "subtasks": [
+        {
+          "name": "Define ticket types",
+          "completed": true
+        },
+        {
+          "name": "Set up availability:",
+          "completed": false
+        },
+        {
+          "name": "Customize booking forms",
+          "completed": false
+        },
+        {
+          "name": "Integrate payment processing",
+          "completed": false
+        },
+        {
+          "name": "Add booking logic",
+          "completed": false
+        },
+        {
+          "name": " Finalizing and Launching",
+          "completed": false
+        }
+      ],
+      "payment": {
+        "amount": "20000",
+        "currency": "INR",
+        "method": "Credit Card",
+        "status": "Pending"
+      },
+      "id": 3
+    }
+  ],
+  "history": [
+    {
+      "title": "as",
+      "description": "",
+      "priority": "Medium",
+      "dueDate": "",
+      "project": "",
+      "subtasks": [
+        {
+          "name": "asds",
+          "completed": true
+        }
+      ],
+      "payment": {
+        "amount": "",
+        "currency": "USD",
+        "method": "Credit Card",
+        "status": "Paid"
+      },
+      "id": 4,
+      "completedAt": "18/11/2025, 11:49:05",
+      "date": "18/11/2025, 11:49:05"
+    },
+    {
+      "title": "asd",
+      "description": "",
+      "priority": "Medium",
+      "dueDate": "",
+      "project": "",
+      "subtasks": [
+        {
+          "name": "asd",
+          "completed": true
+        }
+      ],
+      "payment": {
+        "amount": "",
+        "currency": "USD",
+        "method": "Credit Card",
+        "status": "Paid"
+      },
+      "completedAt": "18/11/2025, 11:51:39",
+      "date": "18/11/2025, 11:51:39",
+      "id": 5
+    },
+    {
+      "title": "cv",
+      "description": "",
+      "priority": "Medium",
+      "dueDate": "",
+      "project": "",
+      "subtasks": [
+        {
+          "name": "vbn",
+          "completed": true
+        }
+      ],
+      "payment": {
+        "amount": "",
+        "currency": "USD",
+        "method": "Credit Card",
+        "status": "Paid"
+      },
+      "completedAt": "18/11/2025, 11:53:18",
+      "date": "18/11/2025, 11:53:18",
+      "id": 6
+    }
+  ]
+}
